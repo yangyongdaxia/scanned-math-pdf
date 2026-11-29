@@ -1,0 +1,4 @@
+interface:
+  display_name: "扫描公式论文转 Markdown"
+  short_description: "扫描版公式论文转 Markdown、LaTeX 与插图"
+  default_prompt: "Use $scanned-math-pdf to convert this scanned equation-heavy PDF into a validated Markdown note with LaTeX and cropped figures."

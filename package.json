@@ -1,0 +1,11 @@
+{
+  "name": "scanned-math-pdf-skill",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "katex": "^0.16.22",
+    "markdown-it": "^14.1.0",
+    "markdown-it-katex": "^2.0.3",
+    "playwright-core": "^1.55.0"
+  }
+}

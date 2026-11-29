@@ -1,0 +1,55 @@
+{
+  "title": "简化 Navier-Stokes 方程的一般理论",
+  "authors": ["陈国谦", "陈耀松", "高智"],
+  "source": "paper0424.pdf",
+  "source_path": "papers/paper0424.pdf",
+  "tags": ["流体力学", "Navier-Stokes", "SNS方程", "边界层"],
+  "pages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "joins": [
+    {"before": "所以对 NS 方", "after": "程的简化"},
+    {"before": "只有在此", "after": "限度范围内"},
+    {"before": "垂直流线方向的", "after": "相对大小"}
+  ],
+  "figures": [
+    {
+      "path": "assets/paper0424/fig1.png",
+      "caption": "图 1　简化 Navier-Stokes 方程主特征所对应的压力影响域",
+      "anchor": "可得图 1 所示的景象",
+      "placement": "before_next_display"
+    },
+    {
+      "path": "assets/paper0424/fig2.png",
+      "caption": "图 2　流场中热 Mach 锥的形成",
+      "anchor": "如果借助有效热扩散域的概念",
+      "placement": "before_anchor"
+    },
+    {
+      "path": "assets/paper0424/fig3.png",
+      "caption": "图 3　流场中扩散影响域的形成",
+      "anchor": "该回转体在垂直于流线方向的尺度为",
+      "placement": "before_next_display"
+    }
+  ],
+  "replacements": {
+    "Кристов 联络": "Christoffel 联络",
+    "Descates 坐标系": "Descartes 坐标系",
+    "我们置图 3": "我们看图 3",
+    "可见回转体系抛物型的。": "可见回转体是抛物型的。",
+    "${ }^{[4]}$": "<sup>[4]</sup>",
+    "${ }^{[1,3]}$": "<sup>[1,3]</sup>",
+    "${ }^{[5]}$": "<sup>[5]</sup>",
+    "${ }^{[6]}$ 本文对": "<sup>[6]</sup>。本文对"
+  },
+  "notes": [
+    "本文 1989 年 5 月 6 日收到，1990 年 6 月 18 日收到修改稿。",
+    "\\* 现工作单位：中国科学院力学研究所。",
+    "[^1]: 陈国谦，张量流体力学基本方程，中国博士后论文集，第三卷，1990 年。"
+  ],
+  "deliveryNotes": [
+    "原文为 10 页扫描版中文论文，公式统一为 LaTeX。",
+    "图 1—图 3 直接从原 PDF 页面裁切，未重绘。",
+    "原文式 (3.2) 中的梯度/拉普拉斯算子按物理含义统一记为 $\\nabla$ 与 $\\nabla^2$。",
+    "个别模糊字符以 □ 标出；如发现公式细节与原刊不符，请以原 PDF 为准。"
+  ],
+  "shrink_math": true
+}

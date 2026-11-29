@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+work/
+work-test/
+.pipeline-test/
+*.log
+.env
+note.html
+.DS_Store
+Thumbs.db
