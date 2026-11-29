@@ -125,4 +125,4 @@ powershell scripts\run_pipeline.ps1 -Pdf "D:\path\paper.pdf" -OutDir ".\work" -S
 
 ## License
 
-暂未添加开源许可证。若需要公开分发或商用，请先补充合适的 `LICENSE`。
+MIT License. See [LICENSE](LICENSE).
